@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tasty Elements | Offers</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body{
+        background-image: url('/images/bkg.png');
+        background-size: cover;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Tasty Elements</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+          <li class="nav-item"><a class="nav-link active" href="offers.html">Offers</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Offer Banner -->
+  <header class="offer-banner d-flex align-items-center justify-content-center text-center text-white">
+    <div>
+      <h1 class="display-4 fw-bold">Today's Special Offers 🎉</h1>
+      <p class="lead">Grab exclusive discounts on your favorite meals!</p>
+    </div>
+  </header>
+
+  <!-- Offer Cards -->
+  <section class="container my-5">
+    <div class="row g-4">
+
+      <!-- Offer 1 -->
+      <div class="col-md-4">
+        <div class="card shadow-sm offer-card border-success">
+          <div class="card-body">
+            <h5 class="card-title text-success">Flat 30% OFF</h5>
+            <p class="card-text">On all Veg Delights above ₹300.</p>
+            <button class="btn btn-success">Order Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Offer 2 -->
+      <div class="col-md-4">
+        <div class="card shadow-sm offer-card border-danger">
+          <div class="card-body">
+            <h5 class="card-title text-danger">Buy 1 Get 1 Free</h5>
+            <p class="card-text">On Butter Chicken every Sunday.</p>
+            <button class="btn btn-danger">Grab Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Offer 3 -->
+      <div class="col-md-4">
+        <div class="card shadow-sm offer-card border-warning">
+          <div class="card-body">
+            <h5 class="card-title text-warning">Free Dessert 🍨</h5>
+            <p class="card-text">On orders above ₹500.</p>
+            <button class="btn btn-warning text-dark">Claim Offer</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Offer 4 -->
+      <div class="col-md-4">
+        <div class="card shadow-sm offer-card border-primary">
+          <div class="card-body">
+            <h5 class="card-title text-primary">20% OFF for Students</h5>
+            <p class="card-text">Use your student ID to claim discount.</p>
+            <button class="btn btn-primary">Use Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Offer 5 -->
+      <div class="col-md-4">
+        <div class="card shadow-sm offer-card border-info">
+          <div class="card-body">
+            <h5 class="card-title text-info">Midnight Cravings Deal</h5>
+            <p class="card-text">15% OFF on all orders after 10 PM.</p>
+            <button class="btn btn-info text-white">Order Late</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+    <div class="footer text-center bg-dark text-white text-center py-3">
+        <p> Yummy Delights. All rights reserved.</p>
+    </div>
+
+    
+
+</body>
+</html>
